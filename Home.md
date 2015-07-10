@@ -1,4 +1,4 @@
-Welcome to NSIT APP Wiki
+### Welcome to NSIT APP Wiki
 
 # NSIT APP
 
@@ -21,10 +21,17 @@ The app provides following features -
 
 
 # APIs Used 
-## Facebook graph api
+### Facebook graph api
+The facebook graph api is used to fetch the posts of various facebook pages.The format of using graph api is :
+    https://graph.facebook.com/_page_id_/feed?access_token=_access_token_
+In home page, the posts are fetched from NSITOnline faceook page(<https://www.facebook.com/nsitonline>) with page id : 109315262061
+In a similar way, the posts are fetched from other facebook pages of various socities for "My Feed" Section
 
-## Google drive api
 
+
+### Google drive api
+This api is used to fetch the timetable of required branch, semester and section
+   https://docs.google.com/uc?id=_file_id_&export=download
 
 # Dependencies
 https://github.com/lucasr/twoway-view/
@@ -34,7 +41,5 @@ https://github.com/h6ah4i/android-materialshadowninepatch
 https://developers.google.com/youtube/android/player
 
 https://developers.google.com/android/guides/setup
-
-
 
 
