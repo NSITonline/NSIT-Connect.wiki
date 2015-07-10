@@ -1,3 +1,5 @@
+Welcome to NSIT APP wiki
+
 # NSIT APP
 
 NSIT app repository aims to develop an android application for the students of  NSIT(Netaji Subhas Institute ofTechnology) college.
