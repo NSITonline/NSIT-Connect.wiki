@@ -15,8 +15,7 @@ https://github.com/h6ah4i/android-materialshadowninepatch
 
 https://developers.google.com/youtube/android/player
 
-'com.google.android.gms:play-services-maps:6.+'
+https://developers.google.com/android/guides/setup
 
-'com.google.android.gms:play-services-location:6.+'
 
 
