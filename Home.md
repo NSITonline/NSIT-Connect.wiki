@@ -13,7 +13,7 @@ This repository is developed on Android Studio.
 
 The app provides following features -
 * Home Page :  includes important announcements.
-* My Feed : includes various updates, posts and announcements of the college socities.
+* My Feed : includes various updates, posts and announcements of the college societies.
 * Calendar : includes timetable, list of dates attended and missed of a particular lecture.
 * Video : videos of various college events and fests.
 * Professors : list of professors along with their contact details
