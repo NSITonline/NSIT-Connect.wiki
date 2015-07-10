@@ -22,7 +22,7 @@ The app provides following features -
 
 # APIs Used 
 ### Facebook graph api
-The facebook graph api is used to fetch the posts of various facebook pages.The format of using graph api is :
+The facebook graph api (<https://developers.facebook.com/docs/graph-api/using-graph-api/v2.4>) is used to fetch the posts of various facebook pages.The format of using graph api is :
 
     https://graph.facebook.com/_page_id_/feed?access_token=_access_token_
 
@@ -32,9 +32,20 @@ In a similar way, the posts are fetched from other facebook pages of various soc
 
 
 ### Google drive api
-This api is used to fetch the timetable of required branch, semester and section
+This api is used to fetch the timetable of required branch, semester and section.
 
-   https://docs.google.com/uc?id=_file_id_&export=download
+    https://docs.google.com/uc?id=_file_id_&export=download
+
+
+### YouTube Player api
+This api is used to fetch all the YouTube videos of the channel : Junoon - The Photography Club Of NSIT
+
+    https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=_play_id_&key=_key_
+
+### Google Maps api
+This api is used to get the locations of all the landmarks of college, and to get the driving and walking time from user's current location to the destination.
+<https://developers.google.com/maps/documentation/android/>
+            
 
 # Dependencies
 https://github.com/lucasr/twoway-view/
@@ -44,5 +55,4 @@ https://github.com/h6ah4i/android-materialshadowninepatch
 https://developers.google.com/youtube/android/player
 
 https://developers.google.com/android/guides/setup
-
 
