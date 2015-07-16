@@ -1,1 +1,1 @@
-For any sort of questions/doubts you have regarding the documentation written, please contact Swati Garg at swati4star@gmail.com.
+For any sort of questions/doubts you have regarding the documentation, please contact Swati Garg at swati4star@gmail.com.
