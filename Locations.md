@@ -31,7 +31,7 @@ The offline brochure is implemented using a LocationsGroup and Locations structu
 
 It uses a GroupHeader to name the heading of the locations group, a GroupType to specify the type (for assigning the icon in the list), and an array list of all the locations that come under the group.
 
-Locations class is defined as:
+Location class is defined as:
 
 ```java
     class Location{
