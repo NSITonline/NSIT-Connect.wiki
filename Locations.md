@@ -79,6 +79,7 @@ To get the directions related stuff, the following code is responsible:
                 ...
             }
         }
+    ...
 ```
 
 As you can see, the information is obtained using the GET request done to https://maps.googleapis.com/maps/api/directions/.
