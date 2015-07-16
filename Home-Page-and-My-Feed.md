@@ -20,7 +20,7 @@ The Home and MyFeed Module consists of :
 * Show high quality image.
 
 ###1. Fetching the posts
-The facebook posts are fetched by creating an Http Get Request to Facebook graph api n an async task.
+The facebook posts are fetched by creating an Http Get Request to Facebook graph api in an async task. This gives 10 posts.
 
 
 ```java
@@ -49,7 +49,9 @@ The facebook posts are fetched by creating an Http Get Request to Facebook graph
      }
 
 ```
-     
+     The next 10 posts can be obtained by calling the url in "next" field of the json response.
+
+
 ###2. Displaying required information
 
 A http get request is executed and the response is stored in the variable 'text2'. The response if of json format as given below :
