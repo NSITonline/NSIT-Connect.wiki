@@ -19,7 +19,7 @@ The Home and MyFeed Module consists of :
 * Showing detailed description, image, number of likes and created date of the post.
 * Show high quality image.
 
-###1.Fetching the posts
+###1. Fetching the posts
 The facebook posts are fetched by creating an Http Get Request to Facebook graph api n an async task.
 
 
