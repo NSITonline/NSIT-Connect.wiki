@@ -17,7 +17,7 @@ The user's preferences can be changed from [Choose Class](https://github.com/Swa
 
 where, _file_id_ indicates the id of the file to be fetched.
 
-Then, the time table id displayed in a horizontal list view using [Two way view]) https://github.com/lucasr/twoway-view/). Also the list is made infinitely scrollable by adding notifydatasetchanged here :
+Then, the time table id displayed in a horizontal list view using [Two way view](https://github.com/lucasr/twoway-view/). Also the list is made infinitely scrollable by adding notifydatasetchanged here :
 
 ```java
 
