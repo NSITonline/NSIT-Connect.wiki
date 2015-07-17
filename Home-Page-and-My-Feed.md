@@ -49,8 +49,7 @@ The Facebook posts are fetched by creating an Http GET Request to Facebook Graph
      }
 
 ```
-     The next 10 posts can be obtained by calling the url in "next" field of the JSON response.
-
+The next 10 posts can be obtained by calling the url in "next" field of the JSON response.
 
 ###2. Displaying required information
 
