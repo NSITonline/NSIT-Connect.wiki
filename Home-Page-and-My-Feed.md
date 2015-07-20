@@ -65,4 +65,4 @@ To fetch high quality image from facebook graph api, the http get request is mad
     https://graph.facebook.com/_object_id_?fields=images&access_token=_access_token_
 which gives json response in [this](http://www.jsoneditoronline.org/?id=4f17779c2504412b431c7ad9079b20d8) format.
 The image url of reuired image resolution is then obtained.
-The final high quality image is shown in [Image Activity](https://github.com/Swati4star/NSIT-App-v2/blob/master/app/src/main/java/nsit/app/com/nsitapp/ImageActivity.java).The widget used to display image is [TouchImageView](https://github.com/Swati4star/NSIT-App-v2/blob/master/app/src/main/java/functions/TouchImageView.java) which provide gestures to zoom and unzoom the image.
+The final high quality image is shown in [Image Activity](https://github.com/Swati4star/NSIT-App-v2/blob/master/app/src/main/java/nsit/app/com/nsitapp/ImageActivity.java) using [this](https://github.com/MikeOrtiz/TouchImageView).The widget used to display image is [TouchImageView](https://github.com/Swati4star/NSIT-App-v2/blob/master/app/src/main/java/functions/TouchImageView.java) which provide gestures to zoom and unzoom the image.
