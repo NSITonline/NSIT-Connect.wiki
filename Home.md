@@ -50,7 +50,7 @@ This api is used to get the locations of all the landmarks of college, and to ge
 # Dependencies
 https://github.com/lucasr/twoway-view/
 
-https://github.com/h6ah4i/android-materialshadowninepatch
+https://github.com/MikeOrtiz/TouchImageView
 
 https://developers.google.com/youtube/android/player
 
