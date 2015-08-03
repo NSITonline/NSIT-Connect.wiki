@@ -52,6 +52,8 @@ https://github.com/lucasr/twoway-view/
 
 https://github.com/MikeOrtiz/TouchImageView
 
+https://github.com/nispok/snackbar
+
 https://developers.google.com/youtube/android/player
 
 https://developers.google.com/android/guides/setup
