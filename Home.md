@@ -13,11 +13,11 @@ This repository is developed on Android Studio.
 
 The app provides following features -
 * Home Page :  includes important college related announcements.
-* My Feed : includes various updates, posts and announcements of the college societies.
-* Calendar : includes timetable, list of dates attended and missed of a particular lecture,and current attendance status of every lecture.
+* My Feed : includes various updates, posts, and announcements of the college societies.
+* Calendar : includes a timetable, list of dates attended and missed off a particular lecture,and current attendance status of every lecture.
 * Video : Videos of various college events and fests.
 * Professors : list of professors along with their departments and contact details
-* Locations : contains various landmarks of colleges, and show their locations on map and compute estimated time to reach to those places.
+* Locations : contains various landmarks of colleges, and show their locations on the map and compute estimated time to reach to those places.
 
 
 # APIs Used 
@@ -26,13 +26,13 @@ The facebook graph api (<https://developers.facebook.com/docs/graph-api/using-gr
 
     https://graph.facebook.com/_page_id_/feed?access_token=_access_token_
 
-In home page, the posts are fetched from NSITOnline faceook page(<https://www.facebook.com/nsitonline>) with page id : 109315262061
-In a similar way, the posts are fetched from other facebook pages of various socities for "My Feed" Section
+In home page, the posts are fetched from NSITOnline facebook page(<https://www.facebook.com/nsitonline>) with page id : 109315262061
+In a similar way, the posts are fetched from other facebook pages of various societies for "My Feed" Section
 
 
 
 ### Google drive api
-This api is used to fetch the timetable of required branch, semester and section.
+This API is used to fetch the timetable of required branch, semester, and section.
 
     https://docs.google.com/uc?id=_file_id_&export=download
 
@@ -58,3 +58,4 @@ https://developers.google.com/youtube/android/player
 
 https://developers.google.com/android/guides/setup
 
+http://square.github.io/picasso/
