@@ -1,4 +1,4 @@
-### Welcome to NSIT APP Wiki
+### Welcome to NSIT CONNECT APP Wiki
 
 # NSIT APP
 
@@ -31,10 +31,18 @@ In a similar way, the posts are fetched from other facebook pages of various soc
 
 
 
-### Google drive api
+### Timetable api
 This API is used to fetch the timetable of required branch, semester, and section.
+    http://nsitonline.in/NSITconnect/tt2/api/get-data.php?branch=_branch_&semester=_sem_&section=_sec_
 
-    https://docs.google.com/uc?id=_file_id_&export=download
+This(<https://github.com/NSITonline/timetable-json-maker>) is the repository for above api.
+The timetable is entered using below link:
+    http://nsitonline.in/NSITconnect/tt2/
+
+
+### Hackerearth api
+This api is used to fetch all the running and upcoming coding contests.
+    https://www.hackerrank.com/calendar/feed.json
 
 
 ### YouTube Player api
