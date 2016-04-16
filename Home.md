@@ -48,6 +48,13 @@ This api is used to fetch all the running and upcoming coding contests.
     https://www.hackerrank.com/calendar/feed.json
 
 
+### Google Places api
+This api is used to fetch all the nearby hangout places within a given radius.
+
+    https://maps.googleapis.com/maps/api/place/nearbysearch/json?location=_cur_lat,_cur_lon_&radius=_rad&types=_type_&key=_api_key_
+
+
+
 ### YouTube Player api
 This api is used to fetch all the YouTube videos of the channel : Junoon - The Photography Club Of NSIT
 
