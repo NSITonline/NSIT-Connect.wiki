@@ -31,18 +31,14 @@ In a similar way, the posts are fetched from other facebook pages of various soc
 
 
 
-### Timetable api
+### Timetable API
 This API is used to fetch the timetable of required branch, semester, and section.
 
     https://nsitonline.in/NSITconnect/tt2/api/get-data.php?branch=_branch_&semester=_sem_&section=_sec_
 
-This(<https://github.com/NSITonline/timetable-json-maker>) is the repository for above api.
-The timetable is entered using below link:
+This(<https://github.com/NSITonline/timetable-json-maker>) is the repository for above API.
 
-    https://nsitonline.in/NSITconnect/tt2/
-
-
-### Hackerearth api
+### HackerRank api
 This api is used to fetch all the running and upcoming coding contests.
 
     https://www.hackerrank.com/calendar/feed.json
