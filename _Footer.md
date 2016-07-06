@@ -1,1 +1,1 @@
-*This documentation is written by Swati Garg, drop in a mail at swati4star@gmail.com for any queries*
+*This documentation is written by Sagar Aggarwal, drop in a mail at sgaggarwal2009@gmail.com for any queries*
